@@ -1,0 +1,24 @@
+/*
+
+Original 13 6 9 44 18 22 3 11
+
+1st iteration 6 13 9 44 18 22 3 11
+
+2nd iteration 6 9 13 44 18 22 3 11
+3rd iteration 6 9 13 44 18 22 3 11
+4th iteration 6 9 13 18 44 22 3 11
+5th iteration 6 9 13 18 22 44 3 11
+6th iteration 3 6 9 13 18 22 44 11
+7th iteration 3 6 9 11 13 18 22 44
+
+
+
+Worst case runtime for sorting algorithms in terms of n:
+
+(i) Insertion Sort: O(n^2) -> worst case is that the array is in reverse
+(ii) Selection Sort: O(n^2) -> always n^2 since you have to scan over the array even if its sorted 
+(iii) Heap Sort: O(n log n)
+(iv) Merge Sort: O(n log n) -> list always has to be divided 
+(v) Quick Sort: O(n^2) -> pivot lands in smallest or largest every time
+
+*/
