@@ -1,0 +1,43 @@
+Original:  97 16 45 63 13 22 7 58 72
+
+Iteration 1: 16 45 63 13 22 7 58 72 97 -> 8 swaps
+
+Iteration 2: 16 45 13 22 7 58 63 72 97 -> 4 swaps
+
+Iteration 3: 16 13 22 7 45 58 63 72 97 -> 3 swaps
+
+Iteration 4:  13 16 7 22 45 58 63 72 97 -> 2 swaps
+
+Iteration 5: 13 7 16 22 45 58 63 72 97 -> 1 swap
+
+Iteration 6: 7 13 16 22 45 58 63 72 97 -> 1 swap
+
+
+
+19 swaps total. Shortcut for counting swaps: For each number, count how many numbers to its right are smaller, then add those up.
+
+
+
+List the best case run time of each of the following sorting algorithms, in terms of n
+
+
+
+(i) Insertion Sort: O(n)
+    Best case is an already sorted array. Each number is compared once
+    with its left neighbor and nothing shifts.
+
+(ii) Selection Sort: O(n^2)
+    It always scans the whole unsorted part to find the smallest,
+    even if the array is already sorted.
+
+(iii) Heap Sort: O(n log n)
+    It removes the max n times, and each removal percolates down
+    a tree of height log n.
+
+(iv) Merge Sort: O(n log n)
+    It always splits in half, giving log n levels, and each level
+    does O(n) work merging.
+
+(v) Quick Sort: O(n log n)
+    Best case is when the pivot splits the array in half every time.
+    That gives log n levels with O(n) work each to partition.
