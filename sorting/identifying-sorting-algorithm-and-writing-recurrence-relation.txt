@@ -1,0 +1,10 @@
+Concept: Identify Sorting Algorithm from First Pass
+
+Link: https://feprep.net/problems/identify-sorting-algorithm-from-first-pass?studyplan=fe-100
+
+A) Question a shows a selection sort algorithm being used. After the first iteration it shows 22 switching with 4s position. Selection sort does this by iterating over the array, comparing all the values with the smallest value, which initially gets assigned the first value 22, once the smallest is found, it gets switched into the first index. The worst case runtime is O(n^2) because there are n-1 passes and each one scans the unsorted part. This also happens during the best case 
+
+B) Bubble sort. It compares neighboring values and swaps them if they are out of order, so the largest value (91) ends up at the back after one pass. The worst case is O(n²), when the array is in reverse order, because every comparison causes a swap
+
+
+C) In a merge sort, there are two recursive calls, each call has a size of n/2, and extra work being done is to merge the list back, so the answer is 2T(n/2) + n
